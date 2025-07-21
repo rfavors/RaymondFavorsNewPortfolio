@@ -65,7 +65,7 @@ export default function About() {
             transition={{ duration: 0.8, delay: 0.2 }}
           >
             <motion.img
-              src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=600&h=600"
+              src="/attached_assets/3dPixarOFmeInwhiteSuitTransparentbkgrnd_1753141930596.png"
               alt="Raymond E. Favors - Professional Portrait"
               className="w-80 h-80 rounded-full mx-auto border-4 border-neon-cyan/30 shadow-2xl object-cover"
               animate={{
