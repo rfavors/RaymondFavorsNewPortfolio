@@ -137,7 +137,7 @@ Social Media:
 
 ### Recent Changes (July 21, 2024)
 - **Booking System**: Switched to Calendly integration for simplified scheduling
-  - Direct link to Calendly booking page
+  - Direct link to Calendly booking page (calendly.com/rfavors)
   - No complex backend setup required
   - Professional scheduling experience
   - Automatic calendar integration through Calendly

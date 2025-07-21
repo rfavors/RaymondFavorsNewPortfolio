@@ -120,7 +120,7 @@ export default function Booking() {
                 
                 <div className="space-y-4">
                   <motion.a
-                    href="https://calendly.com/raymond-thegeektrepreneur"
+                    href="https://calendly.com/rfavors"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="block w-full bg-gradient-to-r from-neon-cyan to-electric-blue text-deep-black py-3 px-6 rounded-xl font-semibold transition-all duration-300 text-center"
