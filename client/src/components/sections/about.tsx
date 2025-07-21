@@ -86,7 +86,7 @@ export default function About() {
                 src={profileImage}
                 alt="Raymond E. Favors - Professional Portrait"
                 className="absolute inset-0 w-full h-full object-contain object-left-top"
-                style={{ objectPosition: '30% 20%' }}
+                style={{ objectPosition: '15% 10%' }}
                 animate={{
                   scale: [1, 1.05, 1],
                 }}
