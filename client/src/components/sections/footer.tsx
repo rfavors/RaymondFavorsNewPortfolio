@@ -17,10 +17,10 @@ export default function Footer() {
   ];
 
   const socialLinks = [
-    { icon: "fab fa-linkedin", href: "#", label: "LinkedIn" },
-    { icon: "fab fa-youtube", href: "#", label: "YouTube" },
-    { icon: "fab fa-instagram", href: "#", label: "Instagram" },
-    { icon: "fab fa-twitter", href: "#", label: "Twitter" },
+    { icon: "fab fa-linkedin", href: "https://www.linkedin.com/in/raymond-favors-81b77580/", label: "LinkedIn" },
+    { icon: "fab fa-facebook", href: "https://www.facebook.com/profile.php?id=61574957735101", label: "Facebook" },
+    { icon: "fab fa-instagram", href: "https://www.instagram.com/thegeektrepreneur/", label: "Instagram" },
+    { icon: "fab fa-twitter", href: "https://x.com/Koollbreezze", label: "X (Twitter)" },
   ];
 
   const contactInfo = [
@@ -50,6 +50,8 @@ export default function Footer() {
                 <motion.a
                   key={social.label}
                   href={social.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="text-gray-400 hover:text-neon-cyan transition-colors text-xl"
                   whileHover={{ scale: 1.2 }}
                   initial={{ opacity: 0, scale: 0 }}

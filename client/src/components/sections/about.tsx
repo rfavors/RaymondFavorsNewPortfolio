@@ -91,25 +91,40 @@ export default function About() {
             >
               <div className="flex justify-center space-x-6">
                 <motion.a
-                  href="#"
+                  href="https://www.linkedin.com/in/raymond-favors-81b77580/"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="text-gray-400 hover:text-neon-cyan transition-colors text-2xl"
                   whileHover={{ scale: 1.2 }}
                 >
                   <i className="fab fa-linkedin"></i>
                 </motion.a>
                 <motion.a
-                  href="#"
+                  href="https://www.facebook.com/profile.php?id=61574957735101"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="text-gray-400 hover:text-neon-cyan transition-colors text-2xl"
                   whileHover={{ scale: 1.2 }}
                 >
-                  <i className="fab fa-youtube"></i>
+                  <i className="fab fa-facebook"></i>
                 </motion.a>
                 <motion.a
-                  href="#"
+                  href="https://www.instagram.com/thegeektrepreneur/"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="text-gray-400 hover:text-neon-cyan transition-colors text-2xl"
                   whileHover={{ scale: 1.2 }}
                 >
                   <i className="fab fa-instagram"></i>
+                </motion.a>
+                <motion.a
+                  href="https://x.com/Koollbreezze"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-gray-400 hover:text-neon-cyan transition-colors text-2xl"
+                  whileHover={{ scale: 1.2 }}
+                >
+                  <i className="fab fa-twitter"></i>
                 </motion.a>
               </div>
             </motion.div>
