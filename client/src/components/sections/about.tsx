@@ -64,10 +64,8 @@ export default function About() {
             animate={isInView ? { opacity: 1, x: 0 } : {}}
             transition={{ duration: 0.8, delay: 0.2 }}
           >
-            <motion.img
-              src="/attached_assets/3dPixarOFmeInwhiteSuitTransparentbkgrnd_1753141930596.png"
-              alt="Raymond E. Favors - Professional Portrait"
-              className="w-80 h-80 rounded-full mx-auto border-4 border-neon-cyan/30 shadow-2xl object-cover"
+            <motion.div
+              className="w-80 h-80 rounded-full mx-auto border-4 border-neon-cyan/30 shadow-2xl overflow-hidden bg-gradient-to-br from-gray-800/20 to-gray-900/20 flex items-center justify-center"
               animate={{
                 boxShadow: [
                   "0 0 20px rgba(0, 255, 255, 0.3)",
@@ -82,7 +80,23 @@ export default function About() {
                   ease: "easeInOut",
                 },
               }}
-            />
+            >
+              <motion.img
+                src="/attached_assets/3dPixarOFmeInwhiteSuitTransparentbkgrnd_1753141930596.png"
+                alt="Raymond E. Favors - Professional Portrait"
+                className="w-full h-full object-cover object-center scale-110"
+                animate={{
+                  scale: [1.1, 1.15, 1.1],
+                }}
+                transition={{
+                  scale: {
+                    duration: 3,
+                    repeat: Infinity,
+                    ease: "easeInOut",
+                  },
+                }}
+              />
+            </motion.div>
             <motion.div
               className="mt-8"
               initial={{ opacity: 0, y: 20 }}
