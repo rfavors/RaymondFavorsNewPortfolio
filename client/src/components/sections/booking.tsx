@@ -1,12 +1,10 @@
 import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
-import { useRef, useState } from "react";
-import BookingForm from "@/components/booking-form";
+import { useRef } from "react";
 
 export default function Booking() {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, margin: "-100px" });
-  const [showBookingForm, setShowBookingForm] = useState(false);
 
   const features = [
     {
@@ -121,14 +119,16 @@ export default function Booking() {
                 </div>
                 
                 <div className="space-y-4">
-                  <motion.button
-                    className="w-full bg-gradient-to-r from-neon-cyan to-electric-blue text-deep-black py-3 px-6 rounded-xl font-semibold transition-all duration-300"
+                  <motion.a
+                    href="https://calendly.com/raymond-thegeektrepreneur"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="block w-full bg-gradient-to-r from-neon-cyan to-electric-blue text-deep-black py-3 px-6 rounded-xl font-semibold transition-all duration-300 text-center"
                     whileHover={{ scale: 1.05 }}
                     whileTap={{ scale: 0.95 }}
-                    onClick={() => setShowBookingForm(true)}
                   >
-                    Schedule Consultation
-                  </motion.button>
+                    Schedule on Calendly
+                  </motion.a>
                   <p className="text-sm text-gray-500">
                     Available Monday-Friday, 9AM-6PM EST
                   </p>
@@ -138,10 +138,6 @@ export default function Booking() {
           </div>
         </motion.div>
       </div>
-      
-      {showBookingForm && (
-        <BookingForm onClose={() => setShowBookingForm(false)} />
-      )}
     </section>
   );
 }

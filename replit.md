@@ -136,12 +136,11 @@ Social Media:
 - **Type Safety**: End-to-end TypeScript coverage
 
 ### Recent Changes (July 21, 2024)
-- **Booking System**: Implemented comprehensive consultation booking system
-  - Custom booking form with date/time selection
-  - Google Calendar integration (requires API credentials)
-  - SMS notification system to 806-548-5361 (requires Twilio setup)
-  - Backend API endpoints for booking management
-  - Real-time booking storage and validation
+- **Booking System**: Switched to Calendly integration for simplified scheduling
+  - Direct link to Calendly booking page
+  - No complex backend setup required
+  - Professional scheduling experience
+  - Automatic calendar integration through Calendly
 - **Contact Information**: Updated all contact details
   - Email: raymond@thegeektrepreneur.com
   - Phone: 866-358-3662
