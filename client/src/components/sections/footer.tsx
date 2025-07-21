@@ -24,8 +24,8 @@ export default function Footer() {
   ];
 
   const contactInfo = [
-    { icon: "fas fa-envelope", text: "hello@raymondefavors.com" },
-    { icon: "fas fa-phone", text: "+1 (555) 123-4567" },
+    { icon: "fas fa-envelope", text: "raymond@thegeektrepreneur.com" },
+    { icon: "fas fa-phone", text: "866-358-3662" },
     { icon: "fas fa-map-marker-alt", text: "Available Worldwide" },
   ];
 
