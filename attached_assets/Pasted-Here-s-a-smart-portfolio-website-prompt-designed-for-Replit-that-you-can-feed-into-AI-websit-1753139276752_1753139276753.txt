@@ -1,0 +1,56 @@
+Here’s a **smart portfolio website prompt** designed for **Replit** that you can feed into AI website generators or use as a spec to build it yourself. This prompt is tailored for your brand identity (raymondefavors.com), AI-driven services, and your ecosystem of tools:
+
+---
+
+### 🌐 **AI Portfolio Website Prompt for Replit**
+
+**For AI-based builders (Canva Sites, Framer AI, DeepAgent Web, etc.)**
+
+**Prompt:**
+
+> Design a modern, fast-loading, AI-powered portfolio website for Raymond E. Favors, branded as *"The Geektrepreneur"*. The domain is **raymondefavors.com**. This site should position Raymond as a tech-forward consultant and digital business strategist. The site must use the latest UI/UX design patterns, including animated hero sections, smart testimonials, embedded booking forms, and smooth-scrolling one-page layout with dynamic sections.
+>
+> The theme should be futuristic, elegant, and cinematic — blend tech aesthetics with a human touch. Use black/charcoal backgrounds with neon/glow accents (inspired by digital cityscapes or Tron-like palettes).
+>
+> **Homepage Sections** (Single-Page Style):
+>
+> 1. **Hero Section** – Full-screen video background with animated overlay text: “Raymond E. Favors – Future-Ready Business Architect.” Include call-to-action button: *“Book A Consultation”* that links to a live booking calendar.
+> 2. **About Me** – Personal photo + bio. Describe Raymond as a visionary geek, entrepreneur, and AI systems architect. Include storytelling copy: “From bootstrapped hustle to digital empire builder.”
+> 3. **AI Services & Solutions** – Showcase offerings using card-style sections with icons:
+>
+>    * AI Business Consulting
+>    * Automation Strategy
+>    * AI Tools Setup
+>    * Content & Funnel Optimization
+>    * Digital Product Development
+> 4. **Brand Ecosystem** – Use branded icons or screenshots with links to:
+>
+>    * [https://thegeektrepreneur.com](https://thegeektrepreneur.com)
+>    * [https://smartcrmsuite.com](https://smartcrmsuite.com)
+>    * [https://theseofixer.com](https://theseofixer.com)
+>    * [https://geekmailpro.com](https://geekmailpro.com)
+>    * [https://nichenabber.com](https://nichenabber.com)
+>    * [https://slangtrepreneur.com](https://slangtrepreneur.com)
+> 5. **Client Results/Testimonials** – Add real testimonials and before/after visuals from successful client projects.
+> 6. **Consultation Booking** – Integrate Calendly or TidyCal booking widget with form field input and direct scheduling access.
+> 7. **Image Gallery** – Allow for high-res uploads of Raymond’s branding, products, and portfolio screenshots.
+> 8. **Sticky Footer** – Include quick links, contact info, and social media (LinkedIn, YouTube, Instagram).
+>
+> **Technology Stack (compatible with Replit):**
+>
+> * HTML5, CSS3 (Tailwind or Bootstrap)
+> * JavaScript (Alpine.js or GSAP for animation)
+> * Optional: Flask backend or Node.js for form handling
+>
+> **Must-Haves:**
+>
+> * Mobile-first design
+> * SEO-ready
+> * Dark mode default
+> * Speed optimized
+> * AI chatbot popup or floating assistant (optional)
+> * CMS-friendly structure for future updates
+
+---
+
+Would you like a **Kling AI or Google Veo cinematic ad prompt** to promote this site once it’s built? I can also help scaffold this in code directly on Replit.
