@@ -31,7 +31,7 @@ const CheckoutForm = ({ amount, service }: { amount: number; service: string }) 
     const { error } = await stripe.confirmPayment({
       elements,
       confirmParams: {
-        return_url: `${window.location.origin}/success`,
+        return_url: `${window.location.origin}/success?redirect=calendly`,
       },
     });
 
@@ -42,9 +42,11 @@ const CheckoutForm = ({ amount, service }: { amount: number; service: string }) 
         variant: "destructive",
       });
     } else {
+      // Redirect to Calendly immediately after successful payment
+      window.location.href = "https://calendly.com/rfavors";
       toast({
         title: "Payment Successful",
-        description: "Thank you for your purchase! You'll receive booking instructions via email.",
+        description: "Redirecting to schedule your consultation...",
       });
     }
 

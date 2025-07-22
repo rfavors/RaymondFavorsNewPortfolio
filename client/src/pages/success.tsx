@@ -1,7 +1,25 @@
 import { motion } from "framer-motion";
-import { Link } from "wouter";
+import { Link, useLocation } from "wouter";
+import { useEffect } from "react";
 
 export default function Success() {
+  const [location] = useLocation();
+  
+  useEffect(() => {
+    // Check if we should redirect to Calendly
+    const searchParams = new URLSearchParams(location.split('?')[1] || '');
+    const shouldRedirect = searchParams.get('redirect') === 'calendly';
+    
+    if (shouldRedirect) {
+      // Show success message briefly, then redirect to Calendly
+      const timer = setTimeout(() => {
+        window.location.href = "https://calendly.com/rfavors";
+      }, 3000); // 3 second delay to show success message
+      
+      return () => clearTimeout(timer);
+    }
+  }, [location]);
+
   return (
     <div className="min-h-screen bg-deep-black">
       {/* Background Effects */}
@@ -53,29 +71,44 @@ export default function Success() {
             transition={{ delay: 0.9 }}
             className="bg-gradient-to-r from-neon-purple/20 to-electric-blue/20 border border-neon-purple rounded-xl p-8 mb-8"
           >
-            <h2 className="text-2xl font-bold text-neon-purple mb-4">What Happens Next?</h2>
+            <h2 className="text-2xl font-bold text-neon-purple mb-4">Redirecting to Calendly...</h2>
             <div className="space-y-4 text-left">
+              <div className="flex items-start">
+                <i className="fas fa-calendar-alt text-neon-cyan mt-1 mr-3"></i>
+                <div>
+                  <h3 className="font-semibold text-white">Schedule Your Session Now</h3>
+                  <p className="text-gray-300">You'll be redirected to Calendly in a few seconds to book your preferred time slot.</p>
+                </div>
+              </div>
               <div className="flex items-start">
                 <i className="fas fa-envelope text-neon-cyan mt-1 mr-3"></i>
                 <div>
                   <h3 className="font-semibold text-white">Email Confirmation</h3>
-                  <p className="text-gray-300">You'll receive a confirmation email with next steps within 15 minutes.</p>
-                </div>
-              </div>
-              <div className="flex items-start">
-                <i className="fas fa-calendar-alt text-neon-cyan mt-1 mr-3"></i>
-                <div>
-                  <h3 className="font-semibold text-white">Schedule Your Session</h3>
-                  <p className="text-gray-300">Use the Calendly link in your email to book your preferred time slot.</p>
+                  <p className="text-gray-300">You'll receive a payment confirmation email within 15 minutes.</p>
                 </div>
               </div>
               <div className="flex items-start">
                 <i className="fas fa-clipboard-list text-neon-cyan mt-1 mr-3"></i>
                 <div>
-                  <h3 className="font-semibold text-white">Preparation Form</h3>
-                  <p className="text-gray-300">Complete a brief questionnaire to maximize your consultation value.</p>
+                  <h3 className="font-semibold text-white">What's Included</h3>
+                  <p className="text-gray-300">1-hour consultation + written action plan + tools checklist.</p>
                 </div>
               </div>
+            </div>
+
+            {/* Manual Calendly Button */}
+            <div className="mt-6 text-center">
+              <p className="text-sm text-gray-400 mb-3">Not redirected automatically?</p>
+              <motion.a
+                href="https://calendly.com/rfavors"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-block bg-gradient-to-r from-neon-cyan to-electric-blue text-deep-black py-2 px-6 rounded-lg font-semibold transition-all duration-300"
+                whileHover={{ scale: 1.05 }}
+                whileTap={{ scale: 0.95 }}
+              >
+                Click Here to Schedule
+              </motion.a>
             </div>
           </motion.div>
 
