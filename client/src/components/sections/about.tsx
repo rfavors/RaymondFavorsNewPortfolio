@@ -88,7 +88,7 @@ export default function About() {
                 className="absolute w-full h-full object-contain"
                 style={{ 
                   objectPosition: 'center 60%',
-                  transform: 'scale(0.9) translateY(20px)'
+                  transform: 'scale(0.9) translateY(40px)'
                 }}
                 animate={{
                   scale: [1, 1.05, 1],
