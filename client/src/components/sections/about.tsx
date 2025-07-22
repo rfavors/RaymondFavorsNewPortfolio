@@ -85,10 +85,13 @@ export default function About() {
               <motion.img
                 src={profileImage}
                 alt="Raymond E. Favors - Professional Portrait"
-                className="absolute w-full h-full object-contain"
+                className="absolute object-cover"
                 style={{ 
-                  objectPosition: 'center 60%',
-                  transform: 'scale(0.9) translateY(40px)'
+                  width: '120%',
+                  height: '120%',
+                  top: '30px',
+                  left: '-20px',
+                  objectPosition: 'center top'
                 }}
                 animate={{
                   scale: [1, 1.05, 1],
