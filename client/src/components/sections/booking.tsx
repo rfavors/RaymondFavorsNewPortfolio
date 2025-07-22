@@ -115,7 +115,18 @@ export default function Booking() {
                     transition={{ duration: 2, repeat: Infinity }}
                   ></motion.i>
                   <h4 className="font-bold text-xl text-gray-800 mb-2">Book Your Time Slot</h4>
-                  <p className="text-gray-600 mb-6">Choose a time that works best for you</p>
+                  <p className="text-gray-600 mb-4">Choose a time that works best for you</p>
+                  
+                  <motion.a
+                    href="https://calendly.com/rfavors"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-block bg-gradient-to-r from-neon-cyan to-electric-blue text-deep-black py-2 px-6 rounded-lg font-semibold transition-all duration-300 mb-4"
+                    whileHover={{ scale: 1.05 }}
+                    whileTap={{ scale: 0.95 }}
+                  >
+                    Book Now!
+                  </motion.a>
                 </div>
                 
                 <div className="space-y-4">
