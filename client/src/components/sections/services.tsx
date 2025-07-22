@@ -41,6 +41,13 @@ export default function Services() {
       description: "Full-stack development of AI-enhanced digital products, SaaS platforms, and innovative solutions that generate recurring revenue.",
       color: "neon-purple",
       bgColor: "from-neon-purple to-electric-blue"
+    },
+    {
+      icon: "fas fa-bullhorn",
+      title: "Online Marketing",
+      description: "Comprehensive digital marketing strategies including social media marketing campaigns and professional video ad creation to maximize your brand reach and engagement.",
+      color: "electric-blue",
+      bgColor: "from-electric-blue to-neon-cyan"
     }
   ];
 
