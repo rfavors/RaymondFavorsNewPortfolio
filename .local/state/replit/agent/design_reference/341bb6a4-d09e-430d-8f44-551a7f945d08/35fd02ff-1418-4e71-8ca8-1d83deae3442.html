@@ -1,0 +1,751 @@
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raymond E. Favors - Future-Ready Business Architect | The Geektrepreneur</title>
+    <meta name="description" content="AI-powered business consulting and automation strategies. Transform your business with cutting-edge AI solutions and digital innovation.">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'sans': ['Inter', 'system-ui', 'sans-serif'],
+                        'display': ['Space Grotesk', 'system-ui', 'sans-serif']
+                    },
+                    colors: {
+                        'neon-cyan': '#00ffff',
+                        'neon-purple': '#8b5cf6',
+                        'electric-blue': '#3b82f6',
+                        'dark-charcoal': '#1a1a1a',
+                        'deep-black': '#0a0a0a'
+                    },
+                    animation: {
+                        'glow': 'glow 2s ease-in-out infinite alternate',
+                        'float': 'float 3s ease-in-out infinite',
+                        'pulse-glow': 'pulse-glow 2s ease-in-out infinite'
+                    },
+                    keyframes: {
+                        glow: {
+                            '0%': { boxShadow: '0 0 20px rgba(0, 255, 255, 0.3)' },
+                            '100%': { boxShadow: '0 0 40px rgba(0, 255, 255, 0.6)' }
+                        },
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-10px)' }
+                        },
+                        'pulse-glow': {
+                            '0%, 100%': { boxShadow: '0 0 20px rgba(139, 92, 246, 0.4)' },
+                            '50%': { boxShadow: '0 0 40px rgba(139, 92, 246, 0.8)' }
+                        }
+                    }
+                }
+            }
+        };
+    </script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body class="bg-deep-black text-white font-sans overflow-x-hidden">
+    
+    <!-- Fixed Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-deep-black/80 backdrop-blur-lg border-b border-neon-cyan/20">
+        <div class="max-w-7xl mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <div class="font-display text-xl font-bold text-neon-cyan">
+                    Raymond E. Favors
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-gray-300 hover:text-neon-cyan transition-colors">Home</a>
+                    <a href="#about" class="text-gray-300 hover:text-neon-cyan transition-colors">About</a>
+                    <a href="#services" class="text-gray-300 hover:text-neon-cyan transition-colors">Services</a>
+                    <a href="#ecosystem" class="text-gray-300 hover:text-neon-cyan transition-colors">Ecosystem</a>
+                    <a href="#testimonials" class="text-gray-300 hover:text-neon-cyan transition-colors">Results</a>
+                    <a href="#contact" class="text-gray-300 hover:text-neon-cyan transition-colors">Contact</a>
+                </div>
+                <button class="md:hidden text-neon-cyan">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative min-h-screen flex items-center justify-center overflow-hidden">
+        <!-- Animated Background -->
+        <div class="absolute inset-0 bg-gradient-to-br from-deep-black via-dark-charcoal to-deep-black">
+            <!-- Circuit pattern overlay -->
+            <div class="absolute inset-0 opacity-10" style="background-image: url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%2240%22 height=%2240%22 viewBox=%220 0 40 40%22><g fill=%22%2300ffff%22><circle cx=%222%22 cy=%222%22 r=%22.5%22/><circle cx=%2238%22 cy=%2238%22 r=%22.5%22/><path d=%22M2,2 L38,38 M38,2 L2,38%22 stroke=%22%2300ffff%22 stroke-width=%22.25%22 fill=%22none%22/></g></svg>');"></div>
+        </div>
+        
+        <!-- Floating Elements -->
+        <div class="absolute top-20 left-10 w-4 h-4 bg-neon-cyan rounded-full animate-float opacity-60"></div>
+        <div class="absolute top-40 right-20 w-6 h-6 bg-neon-purple rounded-full animate-float opacity-40" style="animation-delay: 1s;"></div>
+        <div class="absolute bottom-20 left-20 w-3 h-3 bg-electric-blue rounded-full animate-float opacity-50" style="animation-delay: 2s;"></div>
+        
+        <div class="relative z-10 text-center max-w-6xl mx-auto px-6">
+            <div class="mb-8">
+                <h1 class="font-display text-5xl md:text-7xl font-bold mb-6 leading-tight">
+                    <span class="text-white">Raymond E. Favors</span><br>
+                    <span class="bg-gradient-to-r from-neon-cyan via-electric-blue to-neon-purple bg-clip-text text-transparent animate-pulse">
+                        Future-Ready Business Architect
+                    </span>
+                </h1>
+                <p class="text-xl md:text-2xl text-gray-300 font-light max-w-3xl mx-auto mb-8">
+                    Transforming businesses through AI-powered strategies, automation, and digital innovation. 
+                    Welcome to the future of entrepreneurship.
+                </p>
+            </div>
+            
+            <div class="flex flex-col sm:flex-row gap-6 justify-center items-center">
+                <button class="group relative bg-gradient-to-r from-neon-cyan to-electric-blue text-deep-black px-8 py-4 rounded-xl font-semibold text-lg transition-all duration-300 hover:scale-105 hover:shadow-2xl animate-pulse-glow">
+                    <span class="relative z-10">Book A Consultation</span>
+                    <div class="absolute inset-0 bg-gradient-to-r from-neon-cyan to-electric-blue rounded-xl blur-md opacity-70 group-hover:opacity-100 transition-opacity"></div>
+                </button>
+                <button class="border-2 border-neon-purple text-neon-purple px-8 py-4 rounded-xl font-semibold text-lg hover:bg-neon-purple hover:text-deep-black transition-all duration-300">
+                    View Portfolio
+                </button>
+            </div>
+            
+            <div class="mt-16 text-center">
+                <div class="inline-block animate-bounce">
+                    <i class="fas fa-chevron-down text-neon-cyan text-2xl"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 relative">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div class="order-2 lg:order-1">
+                    <h2 class="font-display text-4xl md:text-5xl font-bold mb-6 text-white">
+                        The <span class="text-neon-cyan">Geektrepreneur</span>
+                    </h2>
+                    <div class="space-y-6 text-gray-300 text-lg leading-relaxed">
+                        <p>
+                            From bootstrapped hustle to digital empire builder, I've navigated the convergence of technology and entrepreneurship for over a decade. As a visionary geek and AI systems architect, I transform complex business challenges into streamlined, automated solutions.
+                        </p>
+                        <p>
+                            My journey spans from grassroots startups to enterprise-level implementations, always with one mission: making advanced technology accessible and profitable for forward-thinking entrepreneurs.
+                        </p>
+                        <div class="grid grid-cols-2 gap-8 mt-12">
+                            <div class="text-center">
+                                <div class="text-4xl font-bold text-neon-cyan mb-2">500+</div>
+                                <div class="text-gray-400">Businesses Transformed</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-4xl font-bold text-neon-purple mb-2">$50M+</div>
+                                <div class="text-gray-400">Revenue Generated</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="order-1 lg:order-2 text-center">
+                    <!-- Professional photo of Raymond looking confident and tech-savvy -->
+                    <img data-mock="true" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=600&h=600" alt="Raymond E. Favors - Professional Portrait" class="w-80 h-80 rounded-full mx-auto border-4 border-neon-cyan/30 shadow-2xl animate-glow object-cover" />
+                    <div class="mt-8">
+                        <div class="flex justify-center space-x-6">
+                            <a href="#" class="text-gray-400 hover:text-neon-cyan transition-colors text-2xl">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                            <a href="#" class="text-gray-400 hover:text-neon-cyan transition-colors text-2xl">
+                                <i class="fab fa-youtube"></i>
+                            </a>
+                            <a href="#" class="text-gray-400 hover:text-neon-cyan transition-colors text-2xl">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 bg-dark-charcoal relative">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="font-display text-4xl md:text-5xl font-bold mb-6 text-white">
+                    AI Services & <span class="text-neon-purple">Solutions</span>
+                </h2>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto">
+                    Cutting-edge AI strategies designed to revolutionize your business operations and accelerate growth
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service Card 1 -->
+                <div class="group relative bg-deep-black/50 backdrop-blur-lg border border-neon-cyan/20 rounded-2xl p-8 hover:border-neon-cyan/60 transition-all duration-300 hover:scale-105">
+                    <div class="absolute inset-0 bg-gradient-to-r from-neon-cyan/5 to-electric-blue/5 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                    <div class="relative z-10">
+                        <div class="w-16 h-16 bg-gradient-to-r from-neon-cyan to-electric-blue rounded-2xl flex items-center justify-center mb-6">
+                            <i class="fas fa-robot text-2xl text-deep-black"></i>
+                        </div>
+                        <h3 class="font-display text-2xl font-bold mb-4 text-white">AI Business Consulting</h3>
+                        <p class="text-gray-300 leading-relaxed">
+                            Strategic AI implementation roadmaps tailored to your industry, helping you identify opportunities and mitigate risks in the AI-driven economy.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Service Card 2 -->
+                <div class="group relative bg-deep-black/50 backdrop-blur-lg border border-neon-purple/20 rounded-2xl p-8 hover:border-neon-purple/60 transition-all duration-300 hover:scale-105">
+                    <div class="absolute inset-0 bg-gradient-to-r from-neon-purple/5 to-neon-cyan/5 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                    <div class="relative z-10">
+                        <div class="w-16 h-16 bg-gradient-to-r from-neon-purple to-neon-cyan rounded-2xl flex items-center justify-center mb-6">
+                            <i class="fas fa-cogs text-2xl text-deep-black"></i>
+                        </div>
+                        <h3 class="font-display text-2xl font-bold mb-4 text-white">Automation Strategy</h3>
+                        <p class="text-gray-300 leading-relaxed">
+                            End-to-end automation solutions that eliminate repetitive tasks, reduce human error, and scale your operations exponentially.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Service Card 3 -->
+                <div class="group relative bg-deep-black/50 backdrop-blur-lg border border-electric-blue/20 rounded-2xl p-8 hover:border-electric-blue/60 transition-all duration-300 hover:scale-105">
+                    <div class="absolute inset-0 bg-gradient-to-r from-electric-blue/5 to-neon-purple/5 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                    <div class="relative z-10">
+                        <div class="w-16 h-16 bg-gradient-to-r from-electric-blue to-neon-purple rounded-2xl flex items-center justify-center mb-6">
+                            <i class="fas fa-tools text-2xl text-deep-black"></i>
+                        </div>
+                        <h3 class="font-display text-2xl font-bold mb-4 text-white">AI Tools Setup</h3>
+                        <p class="text-gray-300 leading-relaxed">
+                            Complete implementation of AI-powered tools and platforms, from ChatGPT integrations to custom machine learning models.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Service Card 4 -->
+                <div class="group relative bg-deep-black/50 backdrop-blur-lg border border-neon-cyan/20 rounded-2xl p-8 hover:border-neon-cyan/60 transition-all duration-300 hover:scale-105">
+                    <div class="absolute inset-0 bg-gradient-to-r from-neon-cyan/5 to-neon-purple/5 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                    <div class="relative z-10">
+                        <div class="w-16 h-16 bg-gradient-to-r from-neon-cyan to-neon-purple rounded-2xl flex items-center justify-center mb-6">
+                            <i class="fas fa-chart-line text-2xl text-deep-black"></i>
+                        </div>
+                        <h3 class="font-display text-2xl font-bold mb-4 text-white">Content & Funnel Optimization</h3>
+                        <p class="text-gray-300 leading-relaxed">
+                            AI-driven content creation and conversion funnel optimization that turns prospects into customers with precision targeting.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Service Card 5 -->
+                <div class="group relative bg-deep-black/50 backdrop-blur-lg border border-neon-purple/20 rounded-2xl p-8 hover:border-neon-purple/60 transition-all duration-300 hover:scale-105 lg:col-start-2">
+                    <div class="absolute inset-0 bg-gradient-to-r from-neon-purple/5 to-electric-blue/5 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                    <div class="relative z-10">
+                        <div class="w-16 h-16 bg-gradient-to-r from-neon-purple to-electric-blue rounded-2xl flex items-center justify-center mb-6">
+                            <i class="fas fa-rocket text-2xl text-deep-black"></i>
+                        </div>
+                        <h3 class="font-display text-2xl font-bold mb-4 text-white">Digital Product Development</h3>
+                        <p class="text-gray-300 leading-relaxed">
+                            Full-stack development of AI-enhanced digital products, SaaS platforms, and innovative solutions that generate recurring revenue.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brand Ecosystem Section -->
+    <section id="ecosystem" class="py-24 relative">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="font-display text-4xl md:text-5xl font-bold mb-6 text-white">
+                    Brand <span class="text-neon-cyan">Ecosystem</span>
+                </h2>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto">
+                    A comprehensive suite of specialized platforms and tools designed to empower your digital transformation
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Brand 1 -->
+                <a href="https://thegeektrepreneur.com" target="_blank" class="group relative bg-gradient-to-br from-deep-black to-dark-charcoal border border-neon-cyan/30 rounded-2xl p-8 hover:border-neon-cyan transition-all duration-300 hover:scale-105 block">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-neon-cyan rounded-xl flex items-center justify-center mr-4">
+                            <i class="fas fa-user-tie text-xl text-deep-black"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-display text-xl font-bold text-white">The Geektrepreneur</h3>
+                            <p class="text-neon-cyan text-sm">Main Hub</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 text-sm mb-4">
+                        Central platform for entrepreneurial insights, AI strategies, and business transformation content.
+                    </p>
+                    <div class="text-neon-cyan text-sm font-semibold group-hover:text-white transition-colors">
+                        Visit Platform <i class="fas fa-external-link-alt ml-2"></i>
+                    </div>
+                </a>
+                
+                <!-- Brand 2 -->
+                <a href="https://smartcrmsuite.com" target="_blank" class="group relative bg-gradient-to-br from-deep-black to-dark-charcoal border border-neon-purple/30 rounded-2xl p-8 hover:border-neon-purple transition-all duration-300 hover:scale-105 block">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-neon-purple rounded-xl flex items-center justify-center mr-4">
+                            <i class="fas fa-users text-xl text-white"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-display text-xl font-bold text-white">Smart CRM Suite</h3>
+                            <p class="text-neon-purple text-sm">Customer Management</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 text-sm mb-4">
+                        Intelligent customer relationship management with AI-powered insights and automation.
+                    </p>
+                    <div class="text-neon-purple text-sm font-semibold group-hover:text-white transition-colors">
+                        Visit Platform <i class="fas fa-external-link-alt ml-2"></i>
+                    </div>
+                </a>
+                
+                <!-- Brand 3 -->
+                <a href="https://theseofixer.com" target="_blank" class="group relative bg-gradient-to-br from-deep-black to-dark-charcoal border border-electric-blue/30 rounded-2xl p-8 hover:border-electric-blue transition-all duration-300 hover:scale-105 block">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-electric-blue rounded-xl flex items-center justify-center mr-4">
+                            <i class="fas fa-search text-xl text-white"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-display text-xl font-bold text-white">The SEO Fixer</h3>
+                            <p class="text-electric-blue text-sm">SEO Optimization</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 text-sm mb-4">
+                        Advanced SEO tools and strategies to dominate search rankings and drive organic traffic.
+                    </p>
+                    <div class="text-electric-blue text-sm font-semibold group-hover:text-white transition-colors">
+                        Visit Platform <i class="fas fa-external-link-alt ml-2"></i>
+                    </div>
+                </a>
+                
+                <!-- Brand 4 -->
+                <a href="https://geekmailpro.com" target="_blank" class="group relative bg-gradient-to-br from-deep-black to-dark-charcoal border border-neon-cyan/30 rounded-2xl p-8 hover:border-neon-cyan transition-all duration-300 hover:scale-105 block">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-neon-cyan rounded-xl flex items-center justify-center mr-4">
+                            <i class="fas fa-envelope text-xl text-deep-black"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-display text-xl font-bold text-white">Geek Mail Pro</h3>
+                            <p class="text-neon-cyan text-sm">Email Marketing</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 text-sm mb-4">
+                        Professional email marketing platform with AI-powered personalization and automation.
+                    </p>
+                    <div class="text-neon-cyan text-sm font-semibold group-hover:text-white transition-colors">
+                        Visit Platform <i class="fas fa-external-link-alt ml-2"></i>
+                    </div>
+                </a>
+                
+                <!-- Brand 5 -->
+                <a href="https://nichenabber.com" target="_blank" class="group relative bg-gradient-to-br from-deep-black to-dark-charcoal border border-neon-purple/30 rounded-2xl p-8 hover:border-neon-purple transition-all duration-300 hover:scale-105 block">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-neon-purple rounded-xl flex items-center justify-center mr-4">
+                            <i class="fas fa-bullseye text-xl text-white"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-display text-xl font-bold text-white">Niche Nabber</h3>
+                            <p class="text-neon-purple text-sm">Market Research</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 text-sm mb-4">
+                        Advanced market research and niche identification tools for profitable business opportunities.
+                    </p>
+                    <div class="text-neon-purple text-sm font-semibold group-hover:text-white transition-colors">
+                        Visit Platform <i class="fas fa-external-link-alt ml-2"></i>
+                    </div>
+                </a>
+                
+                <!-- Brand 6 -->
+                <a href="https://slangtrepreneur.com" target="_blank" class="group relative bg-gradient-to-br from-deep-black to-dark-charcoal border border-electric-blue/30 rounded-2xl p-8 hover:border-electric-blue transition-all duration-300 hover:scale-105 block">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-electric-blue rounded-xl flex items-center justify-center mr-4">
+                            <i class="fas fa-comments text-xl text-white"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-display text-xl font-bold text-white">Slangtrepreneur</h3>
+                            <p class="text-electric-blue text-sm">Culture & Trends</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 text-sm mb-4">
+                        Cultural insights and trend analysis for entrepreneurs targeting diverse markets and communities.
+                    </p>
+                    <div class="text-electric-blue text-sm font-semibold group-hover:text-white transition-colors">
+                        Visit Platform <i class="fas fa-external-link-alt ml-2"></i>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-24 bg-dark-charcoal relative">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="font-display text-4xl md:text-5xl font-bold mb-6 text-white">
+                    Client <span class="text-neon-purple">Results</span> & Testimonials
+                </h2>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto">
+                    Real transformations from businesses that embraced the future of AI-powered operations
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+                <!-- Testimonial 1 -->
+                <div class="bg-deep-black/70 backdrop-blur-lg border border-neon-cyan/20 rounded-2xl p-8">
+                    <div class="flex items-center mb-6">
+                        <!-- Client photo placeholder -->
+                        <img data-mock="true" src="https://pixabay.com/get/gebd77a8c40d5e115097e399d5898facd2684beed090d27be8ad8a4061e3168186fef378d783f2a6a65cc6ce333feb8021be9efeb9beae9f788aef378875295f9_1280.jpg" alt="Sarah Chen - CEO" class="w-12 h-12 rounded-full object-cover mr-4" />
+                        <div>
+                            <h4 class="font-semibold text-white">Sarah Chen</h4>
+                            <p class="text-sm text-neon-cyan">CEO, TechStartup Inc</p>
+                        </div>
+                    </div>
+                    <div class="mb-4">
+                        <div class="flex text-neon-cyan mb-2">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 leading-relaxed text-sm">
+                        "Raymond's AI automation strategy increased our operational efficiency by 300% while reducing costs by 40%. His insights into emerging technologies gave us a competitive edge we never thought possible."
+                    </p>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="bg-deep-black/70 backdrop-blur-lg border border-neon-purple/20 rounded-2xl p-8">
+                    <div class="flex items-center mb-6">
+                        <!-- Client photo placeholder -->
+                        <img data-mock="true" src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=150&h=150" alt="Marcus Rodriguez - Founder" class="w-12 h-12 rounded-full object-cover mr-4" />
+                        <div>
+                            <h4 class="font-semibold text-white">Marcus Rodriguez</h4>
+                            <p class="text-sm text-neon-purple">Founder, Digital Ventures</p>
+                        </div>
+                    </div>
+                    <div class="mb-4">
+                        <div class="flex text-neon-purple mb-2">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 leading-relaxed text-sm">
+                        "Working with Raymond was transformative. His systematic approach to AI implementation helped us scale from $100K to $2.5M in annual revenue within 18 months. Absolutely game-changing."
+                    </p>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="bg-deep-black/70 backdrop-blur-lg border border-electric-blue/20 rounded-2xl p-8">
+                    <div class="flex items-center mb-6">
+                        <!-- Client photo placeholder -->
+                        <img data-mock="true" src="https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=150&h=150" alt="Jessica Park - CMO" class="w-12 h-12 rounded-full object-cover mr-4" />
+                        <div>
+                            <h4 class="font-semibold text-white">Jessica Park</h4>
+                            <p class="text-sm text-electric-blue">CMO, Innovation Labs</p>
+                        </div>
+                    </div>
+                    <div class="mb-4">
+                        <div class="flex text-electric-blue mb-2">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 leading-relaxed text-sm">
+                        "Raymond's content optimization and AI-driven marketing funnels improved our conversion rates by 250%. His strategic vision helped us stay ahead of industry trends and dominate our market."
+                    </p>
+                </div>
+            </div>
+            
+            <!-- Results Stats -->
+            <div class="grid md:grid-cols-4 gap-8 text-center">
+                <div>
+                    <div class="text-4xl font-bold text-neon-cyan mb-2">95%</div>
+                    <div class="text-gray-400">Client Satisfaction</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold text-neon-purple mb-2">300%</div>
+                    <div class="text-gray-400">Average ROI Increase</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold text-electric-blue mb-2">72hrs</div>
+                    <div class="text-gray-400">Average Response Time</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold text-neon-cyan mb-2">24/7</div>
+                    <div class="text-gray-400">Support Available</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Gallery Section -->
+    <section id="portfolio" class="py-24 relative">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="font-display text-4xl md:text-5xl font-bold mb-6 text-white">
+                    Portfolio <span class="text-neon-cyan">Showcase</span>
+                </h2>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto">
+                    A glimpse into successful projects and transformative solutions delivered across various industries
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Portfolio Item 1 -->
+                <div class="group relative overflow-hidden rounded-2xl border border-neon-cyan/20 hover:border-neon-cyan/60 transition-all duration-300">
+                    <!-- Screenshot of AI dashboard implementation -->
+                    <img data-mock="true" src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" alt="AI Analytics Dashboard" class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-110" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-deep-black via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    <div class="absolute bottom-4 left-4 right-4 transform translate-y-full group-hover:translate-y-0 transition-transform duration-300">
+                        <h3 class="font-display text-xl font-bold text-white mb-2">AI Analytics Dashboard</h3>
+                        <p class="text-gray-300 text-sm">Real-time business intelligence platform with predictive analytics</p>
+                    </div>
+                </div>
+                
+                <!-- Portfolio Item 2 -->
+                <div class="group relative overflow-hidden rounded-2xl border border-neon-purple/20 hover:border-neon-purple/60 transition-all duration-300">
+                    <!-- Screenshot of automation workflow -->
+                    <img data-mock="true" src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" alt="Automation Workflow System" class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-110" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-deep-black via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    <div class="absolute bottom-4 left-4 right-4 transform translate-y-full group-hover:translate-y-0 transition-transform duration-300">
+                        <h3 class="font-display text-xl font-bold text-white mb-2">Automation Workflow</h3>
+                        <p class="text-gray-300 text-sm">End-to-end process automation reducing manual work by 80%</p>
+                    </div>
+                </div>
+                
+                <!-- Portfolio Item 3 -->
+                <div class="group relative overflow-hidden rounded-2xl border border-electric-blue/20 hover:border-electric-blue/60 transition-all duration-300">
+                    <!-- Screenshot of e-commerce platform -->
+                    <img data-mock="true" src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" alt="AI-Powered E-commerce Platform" class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-110" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-deep-black via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    <div class="absolute bottom-4 left-4 right-4 transform translate-y-full group-hover:translate-y-0 transition-transform duration-300">
+                        <h3 class="font-display text-xl font-bold text-white mb-2">AI E-commerce Platform</h3>
+                        <p class="text-gray-300 text-sm">Intelligent product recommendations increasing sales by 180%</p>
+                    </div>
+                </div>
+                
+                <!-- Portfolio Item 4 -->
+                <div class="group relative overflow-hidden rounded-2xl border border-neon-cyan/20 hover:border-neon-cyan/60 transition-all duration-300">
+                    <!-- Screenshot of CRM system -->
+                    <img data-mock="true" src="https://images.unsplash.com/photo-1611224923853-80b023f02d71?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" alt="Smart CRM Implementation" class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-110" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-deep-black via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    <div class="absolute bottom-4 left-4 right-4 transform translate-y-full group-hover:translate-y-0 transition-transform duration-300">
+                        <h3 class="font-display text-xl font-bold text-white mb-2">Smart CRM System</h3>
+                        <p class="text-gray-300 text-sm">Customer relationship management with AI-driven insights</p>
+                    </div>
+                </div>
+                
+                <!-- Portfolio Item 5 -->
+                <div class="group relative overflow-hidden rounded-2xl border border-neon-purple/20 hover:border-neon-purple/60 transition-all duration-300">
+                    <!-- Screenshot of content marketing platform -->
+                    <img data-mock="true" src="https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" alt="Content Marketing Platform" class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-110" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-deep-black via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    <div class="absolute bottom-4 left-4 right-4 transform translate-y-full group-hover:translate-y-0 transition-transform duration-300">
+                        <h3 class="font-display text-xl font-bold text-white mb-2">Content Marketing Suite</h3>
+                        <p class="text-gray-300 text-sm">AI-powered content creation and distribution platform</p>
+                    </div>
+                </div>
+                
+                <!-- Portfolio Item 6 -->
+                <div class="group relative overflow-hidden rounded-2xl border border-electric-blue/20 hover:border-electric-blue/60 transition-all duration-300">
+                    <!-- Screenshot of mobile app -->
+                    <img data-mock="true" src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" alt="AI Mobile App Development" class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-110" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-deep-black via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    <div class="absolute bottom-4 left-4 right-4 transform translate-y-full group-hover:translate-y-0 transition-transform duration-300">
+                        <h3 class="font-display text-xl font-bold text-white mb-2">AI Mobile Application</h3>
+                        <p class="text-gray-300 text-sm">Cross-platform mobile app with machine learning features</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="contact" class="py-24 bg-dark-charcoal relative">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="font-display text-4xl md:text-5xl font-bold mb-6 text-white">
+                    Book Your <span class="text-neon-cyan">Consultation</span>
+                </h2>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto">
+                    Ready to transform your business with AI? Let's discuss your vision and create a roadmap to success.
+                </p>
+            </div>
+            
+            <div class="bg-deep-black/70 backdrop-blur-lg border border-neon-cyan/20 rounded-3xl p-8 lg:p-12">
+                <!-- Booking form placeholder -->
+                <div class="grid lg:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <h3 class="font-display text-2xl font-bold mb-6 text-white">Schedule Your Strategy Session</h3>
+                        <div class="space-y-4 mb-8">
+                            <div class="flex items-center text-gray-300">
+                                <i class="fas fa-clock text-neon-cyan mr-3"></i>
+                                <span>60-minute deep dive consultation</span>
+                            </div>
+                            <div class="flex items-center text-gray-300">
+                                <i class="fas fa-video text-neon-cyan mr-3"></i>
+                                <span>Virtual meeting via Zoom/Teams</span>
+                            </div>
+                            <div class="flex items-center text-gray-300">
+                                <i class="fas fa-chart-line text-neon-cyan mr-3"></i>
+                                <span>Custom AI strategy roadmap</span>
+                            </div>
+                            <div class="flex items-center text-gray-300">
+                                <i class="fas fa-handshake text-neon-cyan mr-3"></i>
+                                <span>No-commitment initial consultation</span>
+                            </div>
+                        </div>
+                        
+                        <div class="bg-gradient-to-r from-neon-cyan/10 to-electric-blue/10 rounded-xl p-6 border border-neon-cyan/20">
+                            <h4 class="font-semibold text-neon-cyan mb-2">What We'll Cover:</h4>
+                            <ul class="text-gray-300 text-sm space-y-1">
+                                <li>• Current business challenges and opportunities</li>
+                                <li>• AI implementation strategy for your industry</li>
+                                <li>• ROI projections and timeline estimates</li>
+                                <li>• Next steps for digital transformation</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <!-- Calendly embedding placeholder -->
+                        <div class="bg-white rounded-2xl p-8 text-center">
+                            <div class="text-gray-600 mb-4">
+                                <i class="fas fa-calendar-alt text-4xl mb-4 text-neon-cyan"></i>
+                                <h4 class="font-bold text-xl text-gray-800 mb-2">Book Your Time Slot</h4>
+                                <p class="text-gray-600 mb-6">Choose a time that works best for you</p>
+                            </div>
+                            
+                            <!-- TODO: Replace with actual Calendly or TidyCal widget -->
+                            <div class="space-y-4" data-implementation="Integrate Calendly widget here">
+                                <button class="w-full bg-gradient-to-r from-neon-cyan to-electric-blue text-deep-black py-3 px-6 rounded-xl font-semibold hover:scale-105 transition-transform">
+                                    Select Available Times
+                                </button>
+                                <p class="text-sm text-gray-500">
+                                    Available Monday-Friday, 9AM-6PM EST
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sticky Footer -->
+    <footer class="bg-deep-black border-t border-neon-cyan/20 py-12">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="md:col-span-2">
+                    <div class="font-display text-2xl font-bold text-neon-cyan mb-4">
+                        Raymond E. Favors
+                    </div>
+                    <p class="text-gray-300 text-sm mb-6 max-w-md">
+                        Future-Ready Business Architect specializing in AI-powered strategies, automation, and digital transformation for forward-thinking entrepreneurs.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-neon-cyan transition-colors text-xl">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-neon-cyan transition-colors text-xl">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-neon-cyan transition-colors text-xl">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-neon-cyan transition-colors text-xl">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold text-white mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#about" class="text-gray-400 hover:text-neon-cyan transition-colors">About</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-neon-cyan transition-colors">Services</a></li>
+                        <li><a href="#ecosystem" class="text-gray-400 hover:text-neon-cyan transition-colors">Brand Ecosystem</a></li>
+                        <li><a href="#testimonials" class="text-gray-400 hover:text-neon-cyan transition-colors">Client Results</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-neon-cyan transition-colors">Book Consultation</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold text-white mb-4">Contact Info</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li class="text-gray-400">
+                            <i class="fas fa-envelope text-neon-cyan mr-2"></i>
+                            hello@raymondefavors.com
+                        </li>
+                        <li class="text-gray-400">
+                            <i class="fas fa-phone text-neon-cyan mr-2"></i>
+                            +1 (555) 123-4567
+                        </li>
+                        <li class="text-gray-400">
+                            <i class="fas fa-map-marker-alt text-neon-cyan mr-2"></i>
+                            Available Worldwide
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-neon-cyan/20 mt-12 pt-8 text-center">
+                <p class="text-gray-400 text-sm">
+                    © 2024 Raymond E. Favors. All rights reserved. | 
+                    <span class="text-neon-cyan">The Geektrepreneur</span> | 
+                    Future-Ready Business Architecture
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Smooth Scroll JavaScript -->
+    <script>
+        (function() {
+            // Smooth scroll for navigation links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+
+            // Add scroll effect for navbar
+            window.addEventListener('scroll', function() {
+                const nav = document.querySelector('nav');
+                if (window.scrollY > 50) {
+                    nav.classList.add('bg-deep-black/95');
+                } else {
+                    nav.classList.remove('bg-deep-black/95');
+                }
+            });
+
+            // TODO: Add intersection observer for scroll animations
+            // TODO: Implement mobile menu functionality
+            // TODO: Add form validation for contact forms
+            // TODO: Integrate actual booking calendar widget
+        })();
+    </script>
+</body>
+</html>

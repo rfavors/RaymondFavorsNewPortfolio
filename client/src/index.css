@@ -13,20 +13,22 @@
   --card-foreground: hsl(0, 0%, 98%);
   --border: hsl(240, 3.7%, 15.9%);
   --input: hsl(240, 3.7%, 15.9%);
-  --primary: hsl(180, 100%, 50%);
+  --primary: hsl(16, 100%, 60%);
   --primary-foreground: hsl(240, 10%, 3.9%);
   --secondary: hsl(240, 3.7%, 15.9%);
   --secondary-foreground: hsl(0, 0%, 98%);
-  --accent: hsl(240, 3.7%, 15.9%);
-  --accent-foreground: hsl(0, 0%, 98%);
+  --accent: hsl(16, 100%, 60%);
+  --accent-foreground: hsl(240, 10%, 3.9%);
   --destructive: hsl(0, 62.8%, 30.6%);
   --destructive-foreground: hsl(0, 0%, 98%);
-  --ring: hsl(240, 4.9%, 83.9%);
+  --ring: hsl(16, 100%, 60%);
   --radius: 0.5rem;
-  --neon-cyan: hsl(180, 100%, 50%);
-  --neon-purple: hsl(261, 83%, 58%);
-  --electric-blue: hsl(217, 91%, 60%);
-  --dark-charcoal: hsl(0, 0%, 10%);
+  --neon-cyan: hsl(16, 100%, 60%);
+  --neon-purple: hsl(16, 100%, 50%);
+  --electric-blue: hsl(16, 100%, 65%);
+  --geek-orange: hsl(16, 100%, 55%);
+  --bright-orange: hsl(20, 100%, 60%);
+  --dark-charcoal: hsl(0, 0%, 15%);
   --deep-black: hsl(240, 10%, 4%);
 }
 
@@ -41,15 +43,15 @@
   --card-foreground: hsl(0, 0%, 98%);
   --border: hsl(240, 3.7%, 15.9%);
   --input: hsl(240, 3.7%, 15.9%);
-  --primary: hsl(180, 100%, 50%);
+  --primary: hsl(16, 100%, 60%);
   --primary-foreground: hsl(240, 10%, 3.9%);
   --secondary: hsl(240, 3.7%, 15.9%);
   --secondary-foreground: hsl(0, 0%, 98%);
-  --accent: hsl(240, 3.7%, 15.9%);
-  --accent-foreground: hsl(0, 0%, 98%);
+  --accent: hsl(16, 100%, 60%);
+  --accent-foreground: hsl(240, 10%, 3.9%);
   --destructive: hsl(0, 62.8%, 30.6%);
   --destructive-foreground: hsl(0, 0%, 98%);
-  --ring: hsl(240, 4.9%, 83.9%);
+  --ring: hsl(16, 100%, 60%);
   --radius: 0.5rem;
 }
 
@@ -81,6 +83,14 @@
     color: var(--electric-blue);
   }
   
+  .geek-orange {
+    color: var(--geek-orange);
+  }
+  
+  .bright-orange {
+    color: var(--bright-orange);
+  }
+  
   .dark-charcoal {
     color: var(--dark-charcoal);
   }
@@ -101,6 +111,14 @@
     background-color: var(--electric-blue);
   }
   
+  .bg-geek-orange {
+    background-color: var(--geek-orange);
+  }
+  
+  .bg-bright-orange {
+    background-color: var(--bright-orange);
+  }
+  
   .bg-dark-charcoal {
     background-color: var(--dark-charcoal);
   }
@@ -119,6 +137,14 @@
   
   .border-electric-blue {
     border-color: var(--electric-blue);
+  }
+  
+  .border-geek-orange {
+    border-color: var(--geek-orange);
+  }
+  
+  .border-bright-orange {
+    border-color: var(--bright-orange);
   }
   
   .animate-glow {

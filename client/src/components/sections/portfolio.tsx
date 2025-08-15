@@ -97,6 +97,60 @@ export default function Portfolio() {
             </motion.div>
           ))}
         </div>
+        
+        {/* Skool Community Section */}
+        <motion.div
+          className="mt-24 text-center"
+          initial={{ opacity: 0, y: 30 }}
+          animate={isInView ? { opacity: 1, y: 0 } : {}}
+          transition={{ duration: 0.8, delay: 0.8 }}
+        >
+          <div className="max-w-4xl mx-auto bg-gradient-to-r from-gray-900/50 to-gray-800/50 rounded-3xl border border-neon-cyan/20 p-12 backdrop-blur-sm">
+            <motion.div
+              className="mb-8"
+              whileHover={{ scale: 1.02 }}
+              transition={{ duration: 0.3 }}
+            >
+              <h3 className="font-display text-3xl md:text-4xl font-bold mb-6 text-white">
+                Join the <span className="neon-cyan">Geektrepreneur Academy</span>
+              </h3>
+              <p className="text-xl text-gray-300 mb-8 leading-relaxed">
+                The Tree of Justice - HQ for Digital rebels, A.I. tinkers, and Code slingers. Connect with like-minded entrepreneurs and master cutting-edge AI strategies. The Geeks Shall Inherit the Work!
+              </p>
+              <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-6">
+                <div className="flex items-center text-neon-cyan">
+                  <i className="fas fa-users mr-2"></i>
+                  <span className="font-semibold">Private Community</span>
+                </div>
+                <div className="flex items-center text-neon-purple">
+                  <i className="fas fa-dollar-sign mr-2"></i>
+                  <span className="font-semibold">$29/month</span>
+                </div>
+                <div className="flex items-center text-electric-blue">
+                  <i className="fas fa-code mr-2"></i>
+                  <span className="font-semibold">AI & Code Training</span>
+                </div>
+              </div>
+            </motion.div>
+            
+            <motion.a
+               href="https://www.skool.com/the-geektrepreneurs-6291"
+               target="_blank"
+               rel="noopener noreferrer"
+              className="inline-flex items-center bg-gradient-to-r from-neon-cyan to-electric-blue text-deep-black px-10 py-4 rounded-xl font-bold text-lg hover:shadow-lg hover:shadow-neon-cyan/25 transition-all duration-300 transform hover:scale-105"
+              whileHover={{ scale: 1.05 }}
+              whileTap={{ scale: 0.95 }}
+            >
+              <i className="fas fa-graduation-cap mr-3"></i>
+              Join Geektrepreneur Academy
+              <i className="fas fa-external-link-alt ml-3 text-sm"></i>
+            </motion.a>
+            
+            <p className="text-sm text-gray-400 mt-4">
+              Free to join • Instant access • No spam, just value
+            </p>
+          </div>
+        </motion.div>
       </div>
     </section>
   );
